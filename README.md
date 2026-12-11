@@ -24,4 +24,4 @@ Away from the screen, you'll find me running long distances, trekking in the mou
 
 ---
 
-[![arko97x’s pondtribution graph](https://lilylog.netlify.app/arko97x.svg)](https://lilylog.netlify.app/arko97x)
+[![arko97x’s pondtribution graph](https://lilylog.arccc.co/arko97x.svg)](https://lilylog.arccc.co/arko97x)
