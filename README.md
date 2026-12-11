@@ -21,3 +21,7 @@ Away from the screen, you'll find me running long distances, trekking in the mou
 ---
 
 **Say hello:** [arccc.co](https://arccc.co/) · [LinkedIn](https://www.linkedin.com/in/arkoprabho-bhattacharjee/) · [Instagram](https://www.instagram.com/arccc_co/) · [Email](mailto:arkopublic@gmail.com)
+
+---
+
+[![arko97x’s pondtribution graph](https://lilylog.netlify.app/arko97x.svg)](https://lilylog.netlify.app/arko97x)
