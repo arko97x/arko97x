@@ -10,13 +10,15 @@ Away from the screen, you'll find me running long distances, trekking in the mou
 
 ## A few things I've made
 
-**[Klimate Kundli](https://klimatekundli.com/)** — A personalised climate horoscope based on your birth year and the places you've lived. Built with Nithya for VizChitra 2026.
+**[Lilylog](https://lilylog.arccc.co/)**: A free site that turns your GitHub contribution year into an animated lily pond, a pondtribution graph, if you will! :3
 
-**[Movzart](https://movzart.arccc.co/)** — A web experiment that lets you play a guitar with hand gestures, using your device's camera. A pinch goes a long way.
+**[Klimate Kundli](https://klimatekundli.com/)**: A personalised climate horoscope based on your birth year and the places you've lived. Built with Nithya for VizChitra 2026.
 
-**[Ripple Art](https://ripple-art.vercel.app/)** — A canvas for making art out of colourful ripples. Tap a little, layer a lot, see what happens.
+**[Movzart](https://movzart.arccc.co/)**: A web experiment that lets you play a guitar with hand gestures, using your device's camera. A pinch goes a long way.
 
-**[Wordle Infinity](https://woordle-infinity.vercel.app/)** — A Wordle-style fan game for friends who didn't want to wait until tomorrow. Unlimited games, with a global leaderboard.
+**[Ripple Art](https://ripple-art.vercel.app/)**: A canvas for making art out of colourful ripples. Tap a little, layer a lot, see what happens.
+
+**[Wordle Infinity](https://wordle.arccc.co/)**: A Wordle-style fan game for friends who didn't want to wait until tomorrow. Unlimited games, with a global leaderboard.
 
 ---
 
